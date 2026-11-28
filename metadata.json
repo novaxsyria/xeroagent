@@ -1,0 +1,6 @@
+{
+  "name": "الرجعة الرابعة — AmberFrame Episode",
+  "description": "A complete A6 Amber Noir 2D animated adaptation of «الرجعة الرابعة» synced to the original Arabic voiceover in the AmberFrame preview player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
